@@ -1,0 +1,396 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\controllers\\dogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\controllers\\dogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\dog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\dog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\dog\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\dog\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\dog\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\dog\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\dog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\dog\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\dog\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\dog\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\empsindept.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\empsindept.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\collectionofdepts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\collectionofdepts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\models\\dept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\models\\dept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\mixedobjectpassing.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\mixedobjectpassing.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\models\\empdeptviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\models\\empdeptviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\searchemp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\searchemp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\collectionofobj.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\collectionofobj.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\singleobjectpassing.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\singleobjectpassing.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\views\\home\\sampledemo3.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\views\\home\\sampledemo3.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|c:\\users\\pari9\\desktop\\capgemini\\day 45\\mvcexampledemo\\mvcexampledemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AC0CF67C-D717-732B-DA51-B6CE133888D7}|MVCExampleDemo\\MVCExampleDemo.csproj|solutionrelative:mvcexampledemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Dog\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Delete.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Dog\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T05:26:28.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DogController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Controllers\\DogController.cs",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Controllers\\DogController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Controllers\\DogController.cs",
+              "RelativeToolTip": "MVCExampleDemo\\Controllers\\DogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:17:19.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Dog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Index.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Dog\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:42:35.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Dog\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Edit.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Dog\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T05:14:25.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Dog\\Details.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Details.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Dog\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T05:05:58.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Dog\\Create.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Dog\\Create.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Dog\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:23:05.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Models\\Dog.cs",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Models\\Dog.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Models\\Dog.cs",
+              "RelativeToolTip": "MVCExampleDemo\\Models\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:10:08.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmpsInDept.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\EmpsInDept.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\EmpsInDept.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\EmpsInDept.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\EmpsInDept.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T06:21:32.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "collectionofdepts.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\collectionofdepts.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\collectionofdepts.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\collectionofdepts.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\collectionofdepts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T06:02:53.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCExampleDemo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:33:59.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dept.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Models\\Dept.cs",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Models\\Dept.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Models\\Dept.cs",
+              "RelativeToolTip": "MVCExampleDemo\\Models\\Dept.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:48:47.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Models\\Employee.cs",
+              "RelativeToolTip": "MVCExampleDemo\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:19:12.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "mixedObjectPAssing.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\mixedObjectPAssing.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\mixedObjectPAssing.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\mixedObjectPAssing.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\mixedObjectPAssing.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T05:10:35.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "display.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\display.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\display.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\display.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\display.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T06:27:35.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T04:25:46.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmpdeptViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Models\\EmpdeptViewModel.cs",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Models\\EmpdeptViewModel.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Models\\EmpdeptViewModel.cs",
+              "RelativeToolTip": "MVCExampleDemo\\Models\\EmpdeptViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T05:05:05.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "searchemp.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\searchemp.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\searchemp.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\searchemp.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\searchemp.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T04:42:41.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "collectionOfObj.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\collectionOfObj.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\collectionOfObj.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\collectionOfObj.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\collectionOfObj.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T06:08:59.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "singleObjectPassing.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\singleObjectPassing.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\singleObjectPassing.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\singleObjectPassing.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\singleObjectPassing.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T05:26:29.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T05:14:00.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "sampleDemo3.cshtml",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\sampleDemo3.cshtml",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Views\\Home\\sampleDemo3.cshtml",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Views\\Home\\sampleDemo3.cshtml",
+              "RelativeToolTip": "MVCExampleDemo\\Views\\Home\\sampleDemo3.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-11T04:57:17.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Program.cs",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\Program.cs",
+              "RelativeToolTip": "MVCExampleDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:33:31.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCExampleDemo\\appsettings.json",
+              "ToolTip": "C:\\Users\\pari9\\Desktop\\Capgemini\\Day 45\\MVCExampleDemo\\MVCExampleDemo\\appsettings.json",
+              "RelativeToolTip": "MVCExampleDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-11T04:33:12.471Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
